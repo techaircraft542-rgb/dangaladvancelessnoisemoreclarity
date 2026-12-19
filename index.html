@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D365 | Big Bash League Schedule</title>
+  <meta name="description"
+    content="Big Bash League 2026-27 matches schedule and live match tracker on D365." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo">D<span>365</span></div>
+      <a href="https://dangal365.com/" class="btn btn-nav">Join Now</a>
+    </div>
+  </header>
+
+  <!-- MATCHES SCHEDULE -->
+  <main class="matches-page">
+    <div class="container">
+      <section class="bbl-shell" aria-label="Big Bash League Matches">
+
+        <!-- Google-style Top Bar (Matches only) -->
+        <div class="bbl-header">
+          <div class="bbl-title-row">
+            <span class="bbl-league-title">Big Bash League</span>
+            <span class="bbl-season-pill" id="live-sync-status">2026–27</span>
+          </div>
+          <div class="bbl-tab-strip">
+            <div class="bbl-tab active">MATCHES</div>
+          </div>
+        </div>
+
+        <!-- First Scheduled Match (auto-updated) -->
+        <div id="featured-match-slot" class="featured-match-slot"></div>
+
+        <!-- Join Now CTA directly below the first scheduled match -->
+        <div class="mid-cta-strip">
+          <a href="https://dangal365.com/" class="btn btn-primary btn-cta pulse">
+            Join Now
+            <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Complete Remaining Matches Table (auto-updated) -->
+        <div id="matches-table-body" class="matches-table-body"></div>
+
+        <!-- Footer note -->
+        <div class="bbl-table-footer">
+          <span id="timezone-label">All times are in India Standard Time</span>
+          <span class="bbl-auto-note" id="last-updated-label">Auto-updating schedule</span>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo small">D<span>365</span></div>
+      <p class="footer-copy">© 2026 D365. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
